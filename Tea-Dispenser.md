@@ -1,4 +1,5 @@
 ## Download: https://github.com/RedCocoon/TinyPacks/releases/tag/dsp1.0
+Note: This datapack is for Minecraft 1.16+    
 Description: This pack makes tea    
 ## Recipes:    
 Tea Dispenser:     
