@@ -1,0 +1,2 @@
+Download: https://github.com/RedCocoon/TinyPacks/releases/tag/mg1.0    
+Description: This Datapack adds 12 new gems. Mine Emerald Ore, Diamond Ore, Redstone Ore and Nether Gold Ore for Emeralds, Diamonds, Rubies and Opals with three different rarity. All Gemstones except Emerald can be used as Diamonds.
